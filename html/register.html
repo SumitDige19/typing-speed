@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="../css/register.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-left">
+      <img src="../image/image.png" alt="Logo" class="logo">
+    </div>
+    <div id="header-righ">
+      <button class="login-btn" onclick="goToLogin()">Login</button>
+    </div>
+  </header>
+
+  <!-- Registration Form -->
+  <div class="container">
+    <h2>Create Account</h2>
+
+    <form id="registerForm">
+      <input type="email" id="email" placeholder="Enter Email" required>
+      <input type="password" id="password" placeholder="Enter Password" required>
+      <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <!-- Popup -->
+  <div id="popup" class="popup"></div>
+
+  <script src="../js/register.js"></script>
+</body>
+</html>
